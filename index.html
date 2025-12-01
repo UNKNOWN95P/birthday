@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Special Surprise For You!</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- LOGIN / CODE SCREEN -->
+    <div class="page login-page" id="loginPage">
+        <div class="login-container">
+            <h2>Enter a Secret Code</h2>
+            <input type="text" id="secretCode" placeholder="Type the code here" />
+            <button id="submitBtn">Enter</button>
+            <p class="error-message" id="errorMessage"></p>
+        </div>
+    </div>
+
+    <!-- GALLERY PAGE (code: 143) -->
+    <div class="page gallery-page hidden" id="galleryContainer">
+        <h2>My Love ❤️</h2>
+
+        <!-- Loading heart -->
+        <div class="gallery-loader" id="galleryLoader">
+            <div class="heart-loader">💖</div>
+            <p>Loading memories...</p>
+        </div>
+
+        <div class="photos-grid">
+            <!-- Replace with your real images -->
+            <img src="photos/photo1.jpg" alt="Memory 1" />
+            <img src="photos/photo2.jpg" alt="Memory 2" />
+            <img src="photos/photo3.jpg" alt="Memory 3" />
+            <img src="photos/photo4.jpg" alt="Memory 4" />
+            <img src="photos/photo5.jpg" alt="Memory 5" />
+            <img src="photos/photo6.jpg" alt="Memory 6" />
+        </div>
+
+        <button class="back-button" id="backBtn">Back</button>
+    </div>
+
+    <!-- ENVELOPE / LETTER PAGE (code: 14322) -->
+    <div class="page envelope-page hidden" id="envelopeContainer">
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope"></div>
+            <!-- Back button BELOW the envelope -->
+            <button class="back-button" id="backEnvelopeBtn">Back</button>
+        </div>
+
+        <div class="letter" id="letter">
+            <div class="letter-content" id="letterContent">
+                <h1>Happy Birthday My love</h1>
+                <p>
+                    <span class="heart-emoji">💖</span>Happy Birthday meri jaan ❤️🎂! Tera din utna hi khoobsurat ho jitni tu khud hai 🌸✨. Har saal ki tarah is saal bhi main dua karta hoon ki teri zindagi khushiyo se bhari rahe 💫. Tu meri life ka sabse khoobsurat hissa hai aur tujhe muskurate dekhna hi meri sabse badi khushi hai 😊. Yeh din sirf tera hai, isliye main chahunga ki tu har pal enjoy kare aur sabse special feel kare 🎉🎁.
+                </p>
+                <p>
+                    Meri pyaari si princess 👑💕, tu meri duniya ka sabse precious gift hai 🎀. Jab se tu meri life mein aayi hai, sab kuch aur bhi khoobsurat lagne laga hai 🌹✨. Main chahta hoon ki teri zindagi mein kabhi bhi gham na aaye, sirf hasi aur pyaar ho 💖. Tere bina meri duniya adhoori hai, aur tujhe special din pe main sabse pehle wish karna chahta tha ⏰🎂. Happy Birthday meri jaan, always stay the way you are! 🥰
+                </p>
+                <p>
+                    Aaj ka din sirf teri muskaan aur khushiyo ke naam hai 💕🌈. Tujhe hamesha itna pyaar aur respect mile jitna tu deserve karti hai 🙏💖. Har saal tujhe naye sapne milte rahe aur tu unhe pura kare 💫. Tere saath har moment meri zindagi ka best moment lagta hai 🌸🥹. Bas yahi dua hai ki tera har birthday pehle se bhi zyada special ho aur hum hamesha saath rahein 🤞❤️.
+                </p>
+                <p>
+                    Meri jaan 😘🎉, tu meri smile ki wajah hai aur meri life ki heartbeat 💓. Tere bina ek pal bhi sochna mushkil hai aur tujhe khush rakhna meri sabse badi responsibility hai 🌹. Tujhe dekh kar mujhe hamesha lagta hai ki main duniya ka sabse lucky insaan hoon 🍀🥰. Tere is khaas din pe main bas yahi kehna chahta hoon ki main tujhe har janam mein chahunga ❤️. Happy Birthday love, ab party karte hain 🥳🎂🍫!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Emoji Rain -->
+    <div id="emoji-rain-container"></div>
+
+    <!-- FULL-SCREEN PHOTO VIEWER -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img id="lightboxImage" class="lightbox-image" src="" alt="Full view" />
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
